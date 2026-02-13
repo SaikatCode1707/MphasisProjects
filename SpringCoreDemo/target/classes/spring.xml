@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.springframework.org/schema/beans
+                          http://www.springframework.org/schema/beans/spring-beans.xsd">
+   <!-- Bean definitions here -->
+
+
+
+	<bean name="cert" class="demo.spring.core.Certificate">
+		<property name="id"><value>101</value></property>
+		<property name="title"><value>OCJP</value></property>
+		<property name="fees"><value>28000</value></property>
+	</bean>
+	<bean name="cert2" class="demo.spring.core.Certificate">
+		<constructor-arg name="id">
+			<value>102</value>
+		</constructor-arg>
+		<constructor-arg name="title" value="OCJA"/>
+		<constructor-arg name="fees" type="double" value="35000"/>
+	</bean>
+	
+
+	<bean name="stud" class="demo.spring.core.Student">
+		<property name="id"><value>102</value></property>
+		<property name="name"><value>Saikat Bera</value></property>
+		<property name="subjects">
+			<array>
+				<value>Math</value>
+				<value>Physics</value>
+				<value>Chemistry</value>
+				<value>Biology</value>
+			</array>
+		</property>
+		<property name="activities">
+			<list>
+				<value>Swimming</value>
+				<value>Cricket</value>
+				<value>Art and Craft</value>
+			</list>
+		</property>
+		<property name="scores">
+			<map>
+				<entry key="Spell Bee" value="98"></entry>
+				<entry key="Math Olympiad" value="67"></entry>
+				<entry key="Annual Exam" value="88"></entry>
+			</map>
+		</property>
+		<property name="certificate" ref="cert"></property>
+	</bean>
+	
+
+</beans>

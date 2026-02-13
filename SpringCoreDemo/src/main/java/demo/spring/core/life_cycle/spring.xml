@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.springframework.org/schema/beans
+                          http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+
+	<bean name="trainer" class="demo.spring.core.life_cycle.Trainer" scope="singleton">
+		<property name="name" value="#{'Saikat'.toUpperCase()}"></property>
+		<property name="subject" value="#{'Java'}"></property>
+	</bean>
+	
+	<bean name="course" class="demo.spring.core.life_cycle.Course"
+		init-method="abc"
+		destroy-method="des"
+		scope="prototype"
+	>
+		<property name="title" value="#{trainer.subject}"></property>
+		<property name="fees" value="#{23000*2}"></property>
+	</bean>
+     
+     <bean class="demo.spring.core.life_cycle.CustomProcessor"/>             
+                          
+</beans>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Data Sender</title>
+</head>
+<body>
+	<form action="studentServlet" method="get">
+		<input type="text" name="name" placeholder="Enter your name"><br><br>
+		<input type="number" name="mobileNumber" placeholder="Enter your mobile number"><br><br>
+		<input type="date" name="admissionDate" placeholder="Enter your date of admission"><br><br>
+		
+		<select name="mainSubjects" multiple>
+			<option value="math">Math</option>
+			<option value="physics">Physics</option>
+			<option value="chemistry">Chemistry</option>
+			<option value="biology">Biology</option>
+			<option value="social">Social</option>
+			<option value="english">English</option>
+			<option value="geography">Geography</option>
+		</select>
+		
+		<br><br>
+		<input type="submit" value="Submit">
+	</form>
+</body>
+</html>

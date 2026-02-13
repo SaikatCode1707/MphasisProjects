@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Registration Page</title>
+<style type="text/css">
+	body{
+		font-family: 'Arial';
+	}
+</style>
+</head>
+<body>
+
+	<h1>Registration Form</h1>
+	<form action="studentServlet" method="post">
+		Name : <input type="text" name="username" placeholder="Enter your name"> <br><br>
+		Age : <input type="number" name="age" placeholder="Enter your age"><br><br>
+		
+		Gender : <br>
+		<input type="radio" name="gender" value="male">Male <br>
+		<input type="radio" name="gender" value="female">Female <br>
+		<input type="radio" name="gender" value="other">Other <br>
+		<br>
+		Choose your skills : <br>
+		<input type="checkbox" name="skills" value="MongoDB">MongoDB
+		<input type="checkbox" name="skills" value="Express">Express
+		<input type="checkbox" name="skills" value="Node JS">Node JS
+		<input type="checkbox" name="skills" value="Java">Java
+		<input type="checkbox" name="skills" value="Spring">Spring
+		<input type="checkbox" name="skills" value="Spring boot">Spring boot
+		<input type="checkbox" name="skills" value="Next js">Next js
+		<input type="checkbox" name="skills" value="NUXT">NUXT
+		<input type="checkbox" name="skills" value="Vue JS">Vue JS
+		<input type="checkbox" name="skills" value="Angular">Angular
+		<input type="checkbox" name="skills" value="dot net">dot net
+		<input type="checkbox" name="skills" value="R">R
+		<br><br>
+		Choose your city : <br>
+		<select name="city">
+			<option value="Kolkata">kolkata</option>
+			<option value="Mumbai">Mumbai</option>
+			<option value="Delhi">Delhi</option>
+			<option value="Bihar">Bihar</option>
+			<option value="Bangalore">Bangalore</option>
+			<option value="Chennai">Chennai</option>
+		</select>
+		<br><br>
+		<input type="submit" value="Submit">
+	</form>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sync/Async</title>
+<style type="text/css">
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+	html{
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+	body{
+		margin-top: 3rem;
+		width: 30%;
+		font-family: 'Poppins';
+		color: white;
+		background-color: black;
+		border: 2px solid white;
+		padding: 1rem;
+		border-radius: 0.5rem;
+	}
+	h2{
+		font-family: 'Bungee';
+	}
+	.temp_details{
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: start;
+		padding: 2rem;
+		background-color: white;
+		color: black;
+		font-weight: 700;
+	}
+	.temp_details h6{
+		font-weight: 300;
+	}
+	.city_details{
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+	.city_input input{
+		padding: 0.5rem;
+		border: none;
+		background-color: white;
+		font-weight: 700;
+		border-radius: 0.5rem;
+	}
+	.city_input button{
+		background-color: white;
+		color: black;
+		transition: all 0.2s ease-in-out;
+		cursor: pointer;
+		border: 1px solid transparent;
+		padding: 0.5rem;
+		border-radius: 0.5rem;
+	}
+	.city_input button:hover{
+		background-color: black;
+		color: white;
+		border: 1px solid white;
+	}
+	
+</style>
+</head>
+<body>
+	<div class="city_details">
+		<h2 id="cityTitle">Pune</h2>
+		<div class="city_input" >
+			<input id="cityName" type="text" name="cityName" placeholder="Enter your city">
+			<button onclick="handleCityButton()" type="submit">Submit</button>
+		</div>
+	</div>
+	<hr>
+	<div class="temp_details">
+		<p>Temparature : <span id="temp"> ---</span>F</p>
+		<h6>Wait 2 second before displaying the output</h6>
+		<button onclick="fetchSync()">Fetch Details</button>
+	</div>
+	
+</body>
+
+<script type="text/javascript">
+	function fetchSync(){
+		const xhr = new XMLHttpRequest();
+		xhr.open("GET","temprature",false);
+		xhr.send();
+		document.getElementById('temp').innerText = xhr.responseText;
+		
+	}
+	
+	//setInterval(fetchSync,2000);
+	async function fetchAsync(){
+		const response = await fetch("temprature");
+		const data = await response.text();
+		document.getElementById('temp').innerText = data;
+	}
+	
+	function handleCityButton(){
+		let city = document.getElementById('cityName').value;
+		document.getElementById('cityName').value = "";
+		
+		document.getElementById('cityTitle').innerText = city;
+		console.log(city)
+		fetchAsync();
+	}
+</script>
+</html>
