@@ -1,0 +1,17 @@
+<%@page import="app.mgmt.book.model.Book"%>
+<%@page import="java.util.List"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+</head>
+<body>
+	<%
+		List<Book> books = (Book)request.getAttribute("books");
+	%>
+	<h1>Hello it is my dashboard</h1>
+</body>
+</html>

@@ -17,7 +17,14 @@ public class DbUtils {
 	public static final String INSERT_BOOK = "INSERT INTO `spring_jdbc_demo`.`books` \r\n"
 			+ "  (`book_name`, `book_price`, `no_of_copies`, `in_stock`, `date_of_publication`) \r\n"
 			+ "  VALUES (?, ?, ?, ?, ?)";
-	public static final String UPDATE_BOOK = "UPDATE `spring_jdbc_demo`.`books` SET no_of_copies = :n , in_stock = :s where book_id = :id";
+	public static final String UPDATE_BOOK =
+		    "UPDATE `spring_jdbc_demo`.`books` SET " +
+		    "book_name = :bn, " +
+		    "book_price = :bp, " +
+		    "no_of_copies = :n, " +
+		    "in_stock = :s, " +           
+		    "date_of_publication = :dop " +
+		    "WHERE book_id = :id";
 	public static final String DELETE_BOOK = "DELETE FROM `spring_jdbc_demo`.`books` WHERE book_id = ?";
 	
 	public static final String GET_BOOK = "SELECT * FROM `spring_jdbc_demo`.`books` WHERE book_id = ?";

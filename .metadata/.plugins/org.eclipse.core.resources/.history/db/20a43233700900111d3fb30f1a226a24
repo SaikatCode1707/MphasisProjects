@@ -1,0 +1,17 @@
+package app.orm.mvc.aspect;
+
+import org.aspectj.lang.JoinPoint;
+import org.aspectj.lang.annotation.After;
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Before;
+import org.springframework.stereotype.Component;
+
+@Aspect
+@Component
+public class BookDaoImplLoggingAspect{
+	
+	@After("execution(* app.orm.mvc.dao.BookDaoImpl.insertBook(..))")
+	public void beforeInsert(JoinPoint jp) {
+		System.out.println("\n Before insertBook: "+jp.getSignature().getName());
+	}
+}

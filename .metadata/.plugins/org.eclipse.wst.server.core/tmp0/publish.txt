@@ -1,0 +1,3 @@
+#Tomcat publish data
+#Sat Feb 14 14:25:22 IST 2026
+org.eclipse.jst.j2ee.server\:/binary\:C\:\\Users\\saikat.bera\\.m2\\repository\\org\\springframework\\spring-web\\5.3.38\\spring-web-5.3.38.jar=WEB-INF/lib/spring-web-5.3.38.jar

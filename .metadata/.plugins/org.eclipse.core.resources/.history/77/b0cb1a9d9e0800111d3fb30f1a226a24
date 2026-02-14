@@ -1,0 +1,24 @@
+<%@page import="app.mgmt.book.model.Book"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<%
+		Book book = (Book)request.getAttribute("book");
+	%>
+	<h4>Update Book : <%=book.getBookName() %></h4>
+	<form action="<%=application.getContextPath()%>/book/update" method="post">
+		<input type="text" name="book_name" value="<%=book.getBookName()%>"><br>
+		<br> <input type="number" name="book_price" value="<%=book.getBookPrice()%>"> <br>
+		<br> <input type="number" name="no_of_copies" value="<%=book.getNoOfCopies()%>"><br>
+		<br> <input type="date" name="date_of_publication" value="<%=book.getDateOfPublication()%>"><br>
+		<br> <input type="submit" value="Submit">
+	</form>
+	
+</body>
+</html>

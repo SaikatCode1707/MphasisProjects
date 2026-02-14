@@ -1,0 +1,72 @@
+package app.orm.mvc.dao;
+
+import java.util.List;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.jdbc.core.namedparam.MapSqlParameterSource;
+import org.springframework.orm.hibernate5.HibernateTemplate;
+
+import app.orm.mvc.model.Book;
+
+
+
+public class BookDaoImpl implements BookDao {
+	
+	@Autowired
+	private SessionFactory sessionFactory;
+	
+	public SessionFactory getSessionFactory() {
+		return sessionFactory;
+	}
+
+	public void setSessionFactory(SessionFactory sessionFactory) {
+		this.sessionFactory = sessionFactory;
+	}
+	
+	public Session getSession() {
+		return sessionFactory.getCurrentSession();
+	}
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	@Override
+	public int insertBook(Book book) {
+		return 0;
+	}
+
+	@Override
+	public boolean modifyBook(Book book) {
+		return false;
+	}
+
+	@Override
+	public Book getOneBook(int bookId) {
+		return jdbcTemplate.queryForObject(DbUtils.GET_BOOK,new BookRowMapper(),bookId);
+	}
+	
+	@Override
+	public List<Book> getAllBooks() {
+		return jdbcTemplate.query(DbUtils.GET_ALL_BOOKS, new BookRowMapper());
+	}
+
+	@Override
+	public int deleteOneBookById(int bookId) {
+		return jdbcTemplate.update(DbUtils.DELETE_BOOK, bookId);
+		
+	}
+}

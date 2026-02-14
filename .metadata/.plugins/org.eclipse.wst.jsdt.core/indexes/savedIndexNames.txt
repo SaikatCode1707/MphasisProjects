@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\saikat.bera\eclipse-workspace\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1748564575.index
+86830970.index
+1912798479.index
+1748564575.index
+1502059768.index
+516909896.index
+146207258.index

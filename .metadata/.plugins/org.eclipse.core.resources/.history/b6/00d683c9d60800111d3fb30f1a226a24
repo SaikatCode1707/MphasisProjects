@@ -1,0 +1,55 @@
+package app.orm.mvc.dao;
+
+import java.util.List;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.springframework.beans.factory.annotation.Autowired;
+
+import app.orm.mvc.model.Book;
+
+
+
+public class BookDaoImpl implements BookDao {
+	
+	@Autowired
+	private SessionFactory sessionFactory;
+	
+	public SessionFactory getSessionFactory() {
+		return sessionFactory;
+	}
+
+	public void setSessionFactory(SessionFactory sessionFactory) {
+		this.sessionFactory = sessionFactory;
+	}
+	
+	public Session getSession() {
+		return sessionFactory.getCurrentSession();
+	}
+	
+	@Override
+	public int insertBook(Book book) {
+		return 0;
+	}
+
+	@Override
+	public boolean modifyBook(Book book) {
+		return false;
+	}
+
+	@Override
+	public Book getOneBook(int bookId) {
+		return null;
+	}
+	
+	@Override
+	public List<Book> getAllBooks() {
+		return getSession().createQuery("from Book").getResultList();
+	}
+
+	@Override
+	public int deleteOneBookById(int bookId) {
+		return 0;
+		
+	}
+}

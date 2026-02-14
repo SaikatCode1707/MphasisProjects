@@ -1,0 +1,5 @@
+package app.orm.mvc.aspect;
+
+public class BookDaoImplLoggingAspect {
+
+}

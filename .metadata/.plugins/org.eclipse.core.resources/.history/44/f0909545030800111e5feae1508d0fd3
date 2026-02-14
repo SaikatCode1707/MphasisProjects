@@ -1,0 +1,40 @@
+<%@page import="app.mgmt.book.model.Book"%>
+<%@page import="java.util.List"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+</head>
+<body>
+	<%
+		List<Book> books = (List<Book>)request.getAttribute("books");
+		out.print(books);
+	%>
+	<table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Copies</th>
+            <th>Availability</th>
+            <th>Publication Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>101</td>
+            <td>Sample Book</td>
+            <td>450.00</td>
+            <td>20</td>
+            <td>Available</td>
+            <td>2025-08-15</td>
+        </tr>
+    </tbody>
+</table>
+	
+</body>
+</html>

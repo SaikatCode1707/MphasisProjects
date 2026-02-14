@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\saikat.bera\eclipse-workspace"/>
+			<item value="C:\Users\saikat.bera\JEE(Java Enterprice Environment)"/>
+			<item value="C:\Users\saikat.bera\eclipse-workspace\SpringCoreDemo"/>
+			<item value="C:\Users\saikat.bera\JEE(Java Enterprice Environment)\Ex02HibernateDemo"/>
+			<item value="C:\Users\saikat.bera\JEE(Java Enterprice Environment)\EcomApp"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="app.mgmt.book"/>
+			<item value="app.mgmt.book.BookMgmtApp"/>
+			<item value="demo.jdbc.spring.SpringJdbcDemo"/>
+			<item value="demo.spring_core.SpringCoreDemo"/>
+			<item value="demo.hibernate.Ex03HibernateDemo"/>
+			<item value="demo.hibernate.HibernateInheritanceMapping"/>
+			<item value="demo.hibernate"/>
+			<item value="myPro.test"/>
+		</list>
+		<list key="groupId">
+			<item value="app.mgmt.book"/>
+			<item value="demo.jdbc.spring"/>
+			<item value="demo.spring_core"/>
+			<item value="demo.hibernate"/>
+			<item value="myPro"/>
+		</list>
+		<list key="artifactId">
+			<item value="TestApp"/>
+			<item value="NewBookApp"/>
+			<item value="BookManagementApp"/>
+			<item value="BookMgmtApp"/>
+			<item value="SpringJdbcDemo"/>
+			<item value="SpringCoreDemo"/>
+			<item value="Ex03HibernateDemo"/>
+			<item value="HibernateInheritanceMapping"/>
+			<item value="Ex02HibernateDemo"/>
+			<item value="HibernateDemo"/>
+			<item value="HibernetDemo"/>
+			<item value="test"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="org.eclipse.m2e.core.ui.internal.dialogs.MavenRepositorySearchDialog">
+		<item key="width" value="480"/>
+		<item key="height" value="531"/>
+		<item key="x" value="720"/>
+		<item key="y" value="162"/>
+	</section>
+</section>

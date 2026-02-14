@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;app.ecom.servlets.GetDetailsServlet.java&apos; to &apos;GetDetailsAdminServlet.java&apos;&#x0D;&#x0A;- Original project: &apos;EcomApp&apos;&#x0D;&#x0A;- Original element: &apos;app.ecom.servlets.GetDetailsServlet.java&apos;&#x0D;&#x0A;- Renamed element: &apos;app.ecom.servlets.GetDetailsAdminServlet.java&apos;" description="Rename compilation unit &apos;GetDetailsServlet.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java&lt;app.ecom.servlets{GetDetailsServlet.java" name="GetDetailsAdminServlet.java" references="false" stamp="1770356378764" version="1.0"/>
+</session>

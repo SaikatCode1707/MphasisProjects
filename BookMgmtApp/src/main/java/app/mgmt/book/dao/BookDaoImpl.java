@@ -61,8 +61,14 @@ public class BookDaoImpl implements BookDao {
 	@Override
 	public boolean modifyBook(Book book) {
 		MapSqlParameterSource source = new MapSqlParameterSource();
+		
+		System.out.println("I am in book dao impl : "+book);
+		
+		source.addValue("bn", book.getBookName());
+		source.addValue("bp", book.getBookPrice());
 		source.addValue("n", book.getNoOfCopies());
 		source.addValue("s", book.isInStock());
+		source.addValue("dop", book.getDateOfPublication());
 		source.addValue("id", book.getBookId());
 		
 		return namedParameterJdbcTemplate.update(DbUtils.UPDATE_BOOK, source) > 0;
