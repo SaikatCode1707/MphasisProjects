@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" id="WebApp_ID" version="6.0">
+  <display-name>RequestResponse</display-name>
+  <welcome-file-list>
+    <welcome-file>launcher.html</welcome-file>
+  </welcome-file-list>
+  
+  <filter>
+  	<filter-name>LogInFilter</filter-name>
+  	<filter-class>Ex05LogInFilter</filter-class>
+  </filter>
+  <filter-mapping>
+  	<filter-name>LogInFilter</filter-name>
+  	<url-pattern>/login</url-pattern>
+  </filter-mapping>
+  
+  <listener>
+  	<listener-class>Ex06TimeLogListener</listener-class>
+  </listener>
+  
+  <listener>
+  	<listener-class>Ex07AppLogListener</listener-class>
+  </listener>
+  
+  <listener>
+  	<listener-class>Ex08RequestLogListener</listener-class>
+  </listener>
+  
+</web-app>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" id="WebApp_ID" version="6.0">
+  <display-name>JEE_Practice</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+  </welcome-file-list>
+  
+  <!-- application level data : available for all the servlet  -->
+  <context-param>
+  	 <param-name>universal_db_name</param-name>
+  	 <param-value>mySql</param-value>
+  </context-param>
+  <context-param>
+  	 <param-name>universal_db_userName</param-name>
+  	 <param-value>mphasisRoot</param-value>
+  </context-param>
+  <context-param>
+  	 <param-name>universal_db_password</param-name>
+  	 <param-value>root@39</param-value>
+  </context-param>
+  
+  <servlet>
+  	<servlet-name>ConfigDemo</servlet-name>
+  	<servlet-class>practice.jee.ServletConfigDemoServlet</servlet-class>
+  	
+  	<init-param>
+  		<param-name>db_url</param-name>
+  		<param-value>jdbc:db://localhost:8085.com</param-value>
+  	</init-param>
+  	<init-param>
+  		<param-name>db_userName</param-name>
+  		<param-value>root</param-value>
+  	</init-param>
+  	<init-param>
+  		<param-name>db_password</param-name>
+  		<param-value>1234</param-value>
+  	</init-param>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>ConfigDemo</servlet-name>
+  	<url-pattern>/servletConfig</url-pattern>
+  </servlet-mapping>
+  
+  
+</web-app>
