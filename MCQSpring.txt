@@ -1,0 +1,1255 @@
+🟢 BEGINNER LEVEL (1–20)
+1. Java EE is mainly used for:
+
+A. Desktop applications
+B. Enterprise web applications
+C. Mobile applications
+D. Game development
+
+
+2. HTTP protocol is:
+
+A. Stateful
+B. Stateless
+C. Secure by default
+D. Persistent only
+
+
+
+3. Which HTTP method is used to submit form data?
+
+A. GET
+B. POST
+C. DELETE
+D. TRACE
+
+
+
+
+4. Which package contains HttpServlet?
+
+A. java.servlet
+B. javax.servlet
+C. javax.servlet.http
+D. java.http
+
+
+
+5. Which method initializes a servlet?
+
+A. service()
+B. init()
+C. doGet()
+D. destroy()
+
+
+
+
+6. Which method handles POST request?
+
+A. doPost()
+B. doGet()
+C. servicePost()
+D. post()
+
+
+
+
+7. Servlet life cycle contains how many main methods?
+
+A. 2
+B. 3
+C. 4
+D. 5
+
+
+
+8. Which object is used to read client data?
+
+A. HttpServletResponse
+B. ServletConfig
+C. HttpServletRequest
+D. ServletContext
+
+
+
+9. MVC stands for:
+
+A. Model View Controller
+B. Module View Control
+C. Main Version Control
+D. Managed View Component
+
+
+
+
+10. JSP is compiled into:
+
+A. HTML
+B. Servlet
+C. Applet
+D. Bean
+
+
+11. JSP scriptlet tag is written as:
+
+A. <%= %>
+B. <% %>
+C. <%! %>
+D. jsp:script
+
+
+
+12. JSP expression tag is:
+
+A. <%= %>
+B. <% %>
+C. <%! %>
+D. jsp:exp
+
+
+
+13. Which implicit object represents request?
+
+A. request
+B. session
+C. application
+D. page
+
+
+
+14. web.xml is called:
+
+A. Deployment descriptor
+B. Compiler file
+C. Security descriptor
+D. Manifest file
+
+
+15. Filter is mainly used to:
+
+A. Create servlet
+B. Intercept requests
+C. Compile JSP
+D. Destroy session
+
+
+
+16. Which listener tracks application start and stop?
+
+A. ServletRequestListener
+B. HttpSessionListener
+C. ServletContextListener
+D. FilterListener
+
+
+17. JSTL stands for:
+
+A. Java Standard Tag Library
+B. JavaServer Tag Library
+C. JavaScript Tag Library
+D. Java Servlet Template Library
+
+
+18. Which scope lasts for one HTTP request?
+
+A. session
+B. application
+C. request
+D. pageContext
+
+
+
+19. Which method removes servlet from service?
+
+A. stop()
+B. finalize()
+C. destroy()
+D. remove()
+
+
+
+20. Which server is a Java EE application server?
+
+A. Apache HTTP Server
+B. Tomcat
+C. MySQL
+D. MongoDB
+
+
+
+🟡 INTERMEDIATE LEVEL (21–45)
+21. Which object is shared across all users?
+
+A. request
+B. session
+C. application
+D. page
+
+
+22. sendRedirect() causes:
+
+A. Server-side forward
+B. Client-side redirection
+C. Session invalidation
+D. Filter execution
+
+
+
+23. RequestDispatcher.forward() works:
+
+A. Client-side
+B. Server-side
+C. Database-side
+D. JVM-side
+
+
+
+
+24. Which method retrieves form parameter?
+
+A. getParameter()
+B. getAttribute()
+C. getData()
+D. getInput()
+
+
+
+
+25. ServletConfig is used to:
+
+A. Store session data
+B. Read init parameters
+C. Forward request
+D. Manage filter
+
+
+
+
+26. ServletContext is used to:
+
+A. Store per-user data
+B. Share data across application
+C. Read form data
+D. Send response
+
+
+27. Which filter method must call chain.doFilter()?
+
+A. init()
+B. destroy()
+C. doFilter()
+D. service()
+
+
+
+
+28. Filter is configured inside:
+
+A. context.xml
+B. web.xml
+C. server.xml
+D. servlet.xml
+
+
+
+29. HttpSession is created by:
+
+A. Browser
+B. Client
+C. Container
+D. Developer
+
+
+
+30. JSP declaration tag is:
+
+A. <%= %>
+B. <% %>
+C. <%! %>
+D. jsp:decl
+
+
+31. Which implicit object writes output?
+
+A. request
+B. out
+C. session
+D. config
+
+32. Custom tags reduce:
+
+A. Performance
+B. Readability
+C. Java code in JSP
+D. Compilation time
+
+
+
+33. JSTL core tags are prefixed with:
+
+A. fmt
+B. sql
+C. c
+D. fn
+
+
+34. Asynchronous servlet improves:
+
+A. Compilation
+B. Thread efficiency
+C. HTML rendering
+D. Database indexing
+
+
+
+35. asyncSupported attribute is used in:
+
+A. Filter
+B. Servlet
+C. Listener
+D. JSP
+
+
+
+36. HttpSessionListener listens to:
+
+A. Request creation
+B. Session creation
+C. Application start
+D. Filter invocation
+
+
+
+37. Which authentication sends credentials in base64?
+
+A. FORM
+B. BASIC
+C. CLIENT-CERT
+D. DIGEST
+
+
+
+38. Encryption between browser and server uses:
+
+A. HTTP
+B. FTP
+C. HTTPS
+D. SMTP
+
+
+39. Which scope is valid only inside JSP page?
+
+A. page
+B. session
+C. request
+D. application
+
+
+
+
+40. MVC Controller in JEE is usually:
+
+A. JSP
+B. Servlet
+C. Filter
+D. Listener
+
+
+
+
+41. getAttribute() retrieves:
+
+A. Form parameters
+B. Stored objects
+C. Headers
+D. Cookies
+
+
+
+42. Which method invalidates session?
+
+A. remove()
+B. destroy()
+C. invalidate()
+D. close()
+
+43. JSTL formatting tags use prefix:
+
+A. c
+B. fmt
+C. x
+D. sql
+
+
+
+44. AJAX commonly uses:
+
+A. SMTP
+B. XMLHttpRequest
+C. JDBC
+D. JNDI
+
+
+
+45. Custom tags are defined using:
+
+A. TLD file
+B. SQL file
+C. web.xml only
+D. Filter class
+
+
+
+🔴 ADVANCED LEVEL (46–70)
+46. Servlet instance variables are:
+
+A. Thread-safe
+B. Not thread-safe
+C. Immutable
+D. Final
+
+
+
+47. doFilter() belongs to:
+
+A. Servlet
+B. Listener
+C. Filter
+D. JSP
+
+
+
+48. Which object handles response buffering in JSP?
+
+A. config
+B. pageContext
+C. out
+D. application
+
+
+
+49. Which HTTP methods are idempotent?
+
+A. POST
+B. GET & PUT
+C. CONNECT
+D. PATCH
+
+50. Container-managed security is configured in:
+
+A. web.xml
+B. server.xml
+C. context.xml
+D. beans.xml
+
+51. JAAS stands for:
+
+A. Java Authentication and Authorization Service
+B. Java Application Access Security
+C. Java API Authentication System
+D. Java Authorization Application Service
+
+52. Which authentication uses digital certificates?
+
+A. BASIC
+B. FORM
+C. CLIENT-CERT
+D. DIGEST
+
+53. JSP lifecycle method equivalent to init():
+
+A. _jspInit()
+B. jspStart()
+C. jspBegin()
+D. _jspService()
+
+
+
+
+54. _jspService() method handles:
+
+A. Initialization
+B. Request processing
+C. Destruction
+D. Security
+
+
+
+55. Which annotation replaces servlet mapping?
+
+A. @Controller
+B. @WebServlet
+C. @Service
+D. @Component
+
+56. Forward keeps:
+
+A. Same request object
+B. New request object
+C. New session
+D. New response
+
+
+57. sendRedirect creates:
+
+A. Internal dispatch
+B. New request
+C. Same request
+D. Filter chain
+
+
+
+
+58. Asynchronous processing starts using:
+
+A. startAsync()
+B. beginAsync()
+C. asyncStart()
+D. runAsync()
+
+
+
+59. Server-push effect can be simulated using:
+
+A. Polling
+B. FTP
+C. SMTP
+D. JDBC
+
+
+60. ServletContextListener method on startup:
+
+A. contextStart()
+B. contextInitialized()
+C. initContext()
+D. startContext()
+
+
+
+
+61. Request scope ends when:
+
+A. Session expires
+B. Response sent
+C. Server stops
+D. Application closes
+
+
+
+62. Which is NOT thread-safe?
+
+A. Local variables
+B. request object
+C. Servlet instance variables
+D. response object
+
+
+
+63. Filter execution order depends on:
+
+A. Alphabetical order
+B. web.xml mapping order
+C. JVM
+D. Random
+
+
+
+64. Which JSP tag avoids Java code in page?
+
+A. Scriptlet
+B. Declaration
+C. JSTL
+D. Expression
+
+
+
+65. HttpSession default timeout configured in:
+
+A. web.xml
+B. server.xml
+C. context.xml
+D. filter.xml
+
+
+
+66. getParameter() returns:
+
+A. Object
+B. String
+C. Integer
+D. Boolean
+
+
+
+67. Which scope is most memory consuming?
+
+A. page
+B. request
+C. session
+D. application
+
+
+
+68. Which mechanism supports pluggable authentication?
+
+A. JAAS
+B. JDBC
+C. JSTL
+D. JNDI
+
+
+
+69. A Filter can modify:
+
+A. Request
+B. Response
+C. Both
+D. Neither
+
+
+
+70. Which layer handles authentication in container-managed security?
+
+A. JSP
+B. Servlet
+C. Container
+D. Database
+
+
+
+
+
+
+
+
+
+
+
+
+🟢 SECTION A — Fundamentals (20 Questions)
+1. Which component converts JSP into a servlet?
+
+A. Browser
+B. Web Container
+C. Compiler
+D. JVM
+
+2. Which HTTP method is NOT idempotent?
+
+A. GET
+B. PUT
+C. DELETE
+D. POST
+
+3. Servlet API belongs to:
+
+A. J2SE
+B. J2EE / Java EE
+C. JME
+D. Spring Core
+
+4. Which method is called only once in servlet lifecycle?
+
+A. service()
+B. doGet()
+C. init()
+D. doPost()
+
+5. Which object is used to send redirect?
+
+A. HttpServletRequest
+B. HttpServletResponse
+C. ServletContext
+D. ServletConfig
+
+6. MVC Model component usually represents:
+
+A. JSP
+B. Database / Business logic
+C. Servlet
+D. Filter
+
+7. Which scope survives multiple requests from same user?
+
+A. page
+B. request
+C. session
+D. application
+
+8. Which file defines servlet mappings?
+
+A. context.xml
+B. web.xml
+C. server.xml
+D. beans.xml
+
+9. What is default HTTP method of HTML form?
+
+A. POST
+B. GET
+C. PUT
+D. DELETE
+
+10. JSP implicit object "out" is of type:
+
+A. PrintWriter
+B. JspWriter
+C. OutputStream
+D. Writer
+
+11. Which listener tracks request creation?
+
+A. HttpSessionListener
+B. ServletContextListener
+C. ServletRequestListener
+D. FilterListener
+
+12. Which tag avoids Java code in JSP?
+
+A. Scriptlet
+B. Expression
+C. JSTL
+D. Declaration
+
+13. sendRedirect() results in:
+
+A. Same request
+B. New request
+C. Same session only
+D. Server dispatch
+
+14. Servlet instance variables are:
+
+A. Safe
+B. Thread-safe
+C. Not thread-safe
+D. Immutable
+
+15. Which method reads form data?
+
+A. getAttribute()
+B. getParameter()
+C. getInputStream()
+D. getHeader()
+
+16. Filter executes:
+
+A. After servlet only
+B. Before servlet only
+C. Before and after servlet
+D. During JSP compilation
+
+17. Which authentication method uses digital certificates?
+
+A. BASIC
+B. FORM
+C. CLIENT-CERT
+D. DIGEST
+
+18. Which object is shared by entire web app?
+
+A. request
+B. session
+C. application
+D. page
+
+19. JSP lifecycle method handling requests:
+
+A. _jspInit()
+B. _jspService()
+C. destroy()
+D. jspStart()
+
+20. Which is true about HttpServlet?
+
+A. Implements Runnable
+B. Extends GenericServlet
+C. Extends Thread
+D. Implements Filter
+
+🟡 SECTION B — Intermediate (20 Questions)
+21. RequestDispatcher.forward() keeps:
+
+A. Same request & response
+B. New request
+C. New session
+D. Client URL changes
+
+22. Which method destroys session?
+
+A. destroy()
+B. removeAttribute()
+C. invalidate()
+D. close()
+
+23. Which object can store data for one page only?
+
+A. page scope
+B. request scope
+C. session scope
+D. application scope
+
+24. Which method in Filter must call chain.doFilter()?
+
+A. init()
+B. destroy()
+C. doFilter()
+D. service()
+
+25. Asynchronous servlet improves:
+
+A. CPU clock speed
+B. Thread blocking efficiency
+C. JSP compilation
+D. Database indexing
+
+26. startAsync() returns:
+
+A. HttpSession
+B. AsyncContext
+C. Future
+D. Thread
+
+27. Which tag is used to include another JSP at runtime?
+
+A. <%@ include %>
+B. jsp:include
+
+C. jsp:forward
+
+D. jsp:param
+
+28. Difference between forward and redirect is:
+
+A. Redirect is server-side
+B. Forward changes URL
+C. Redirect creates new request
+D. Forward creates new request
+
+29. JAAS mainly provides:
+
+A. Logging
+B. Authorization & Authentication
+C. Thread pooling
+D. JSP compilation
+
+30. Which element defines security constraints?
+
+A. <servlet>
+B. <filter>
+C. <security-constraint>
+D. <listener>
+
+31. Which scope consumes most memory?
+
+A. page
+B. request
+C. session
+D. application
+
+32. Which object provides init parameters to servlet?
+
+A. ServletConfig
+B. ServletContext
+C. HttpSession
+D. RequestDispatcher
+
+33. Which HTTP method is safe?
+
+A. GET
+B. POST
+C. PUT
+D. DELETE
+
+34. Which JSTL tag is used for iteration?
+
+A. <c:if>
+B. <c:forEach>
+C. fmt:formatDate
+
+D. sql:query
+
+35. Which object handles buffering in JSP?
+
+A. config
+B. pageContext
+C. out
+D. application
+
+36. Which is NOT a JSP implicit object?
+
+A. config
+B. application
+C. request
+D. filter
+
+37. ServletContextListener is invoked when:
+
+A. Request created
+B. Session created
+C. Application starts/stops
+D. Filter executes
+
+38. Container-managed security means:
+
+A. Developer handles login
+B. Container handles authentication
+C. Database handles authentication
+D. JSP handles authentication
+
+39. Which method removes attribute from session?
+
+A. invalidate()
+B. removeAttribute()
+C. destroy()
+D. delete()
+
+40. Which annotation declares a servlet?
+
+A. @WebServlet
+B. @Controller
+C. @Service
+D. @Component
+
+🔴 SECTION C — Advanced / Scenario-Based (20 Questions)
+41. Multiple users accessing same servlet may cause:
+
+A. Compilation error
+B. Race condition
+C. JVM crash
+D. Deadlock always
+
+42. To make servlet thread-safe, you should:
+
+A. Use instance variables
+B. Use local variables
+C. Extend Thread
+D. Use static variables
+
+43. Which happens first?
+
+A. Filter
+B. Servlet
+C. JSP
+D. Listener
+
+44. Which method is idempotent?
+
+A. POST
+B. PATCH
+C. GET
+D. CONNECT
+
+45. Which scope remains until server shutdown?
+
+A. page
+B. request
+C. session
+D. application
+
+46. In async servlet, request thread:
+
+A. Blocks
+B. Sleeps
+C. Released back to pool
+D. Destroyed
+
+47. What happens if chain.doFilter() is NOT called?
+
+A. Next filter executes
+B. Request stops
+C. Servlet executes normally
+D. Session invalidates
+
+48. Which authentication sends credentials encoded but not encrypted?
+
+A. FORM
+B. BASIC
+C. CLIENT-CERT
+D. DIGEST
+
+49. In MVC, JSP should contain:
+
+A. Business logic
+B. Database code
+C. Presentation logic
+D. Thread handling
+
+50. Which method ensures HTTPS communication?
+
+A. Redirect
+B. Security constraint with transport-guarantee
+C. Filter
+D. Listener
+
+51. Which scope is safest for temporary data?
+
+A. application
+B. session
+C. request
+D. static variable
+
+52. Which object provides access to servlet context in JSP?
+
+A. config
+B. pageContext
+C. application
+D. session
+
+53. Which method of HttpServlet is abstract?
+
+A. doGet()
+B. doPost()
+C. service()
+D. destroy()
+
+54. What does response.sendError() do?
+
+A. Redirects page
+B. Sends HTTP error code
+C. Invalidates session
+D. Forwards request
+
+55. Which scope is thread-safe by design?
+
+A. application
+B. session
+C. request
+D. instance variable
+
+56. Which lifecycle method is NOT in Servlet?
+
+A. init()
+B. service()
+C. destroy()
+D. execute()
+
+57. In container security, roles are defined in:
+
+A. web.xml
+B. server.xml
+C. context.xml
+D. JSP page
+
+58. Which mechanism allows server to push data without reload?
+
+A. AJAX polling
+B. FTP
+C. SMTP
+D. JDBC
+
+59. Which is best practice in JSP?
+
+A. Heavy Java code
+B. Scriptlets everywhere
+C. Use JSTL and EL
+D. Thread handling
+
+60. Which component manages servlet lifecycle?
+
+A. JVM
+B. Browser
+C. Web Container
+D. Database
+
+
+
+
+
+
+# 🟢 BEGINNER LEVEL (20 MCQs)
+
+### Java EE + JDBC + DAO Fundamentals
+
+1. Which of the following best describes the primary goal of Java EE?
+2. In a Java web application, which component is responsible for handling HTTP requests?
+3. What is the main purpose of JSP in a web application?
+4. Which object in JDBC is responsible for executing SQL queries?
+5. What is the purpose of the `DriverManager` class in JDBC?
+6. Which of the following problems commonly occurs while using raw JDBC?
+7. What is the main advantage of using the DAO design pattern?
+8. In MVC architecture, Servlets usually act as:
+9. Which statement about JDBC resource management is correct?
+10. Why is exception handling more complex in JDBC-based applications?
+
+### Hibernate Basics
+
+11. What is the primary purpose of Hibernate?
+12. ORM stands for:
+13. Which file is typically used to configure Hibernate?
+14. Which interface represents a single unit of work in Hibernate?
+15. What is the purpose of `SessionFactory` in Hibernate?
+16. Which of the following states is NOT part of the Hibernate object lifecycle?
+17. Which annotation is used to mark a class as a persistent entity?
+18. Which method is used to persist an object in Hibernate?
+19. What is one key advantage of Hibernate over JDBC?
+20. What problem does Hibernate solve compared to traditional Servlets + JDBC?
+
+---
+
+# 🟡 INTERMEDIATE LEVEL (50 MCQs)
+
+## Section 1: Java EE + DAO (Conceptual Depth)
+
+1. Which architectural problem arises when SQL logic is tightly coupled with Servlets?
+2. What design principle does DAO primarily support?
+3. Which issue arises due to repetitive JDBC boilerplate code?
+4. What happens if JDBC connections are not properly closed?
+5. How does connection pooling improve JDBC performance?
+
+---
+
+## Section 2: Hibernate Architecture
+
+6. Which component reads `hibernate.cfg.xml` and builds metadata?
+7. What is the difference between `SessionFactory` and `Session`?
+8. Which Hibernate component is thread-safe?
+9. What role does `Transaction` play in Hibernate?
+10. What happens if a transaction is not committed?
+
+---
+
+## Section 3: Object Lifecycle
+
+11. When is an entity considered transient?
+12. When does an entity become persistent?
+13. What happens when `session.close()` is called?
+14. What is a detached object?
+15. Which method reattaches a detached object?
+
+---
+
+## Section 4: CRUD Operations
+
+16. What is the difference between `save()` and `persist()`?
+17. What is the difference between `update()` and `merge()`?
+18. What does `delete()` do internally?
+19. Which method loads data lazily by default?
+20. What exception may occur if lazy loading happens outside a session?
+
+---
+
+## Section 5: Mapping (XML & Annotations)
+
+21. What is the difference between XML mapping and annotations?
+22. Which annotation defines the primary key?
+23. Which annotation is used for auto-generation strategy?
+24. What problem occurs with field-level annotations in large models?
+25. What is granularity problem in annotations?
+26. Which annotation defines one-to-many relationship?
+27. What is the default fetch type for `@OneToMany`?
+28. What issue arises in bidirectional relationships?
+29. How is inheritance handled in Hibernate?
+30. Which inheritance strategy creates one table per hierarchy?
+
+---
+
+## Section 6: HQL
+
+31. HQL operates on:
+32. What is the difference between HQL and SQL?
+33. Which clause is used to fetch associated entities eagerly in HQL?
+34. What is a named query?
+35. Where can named queries be defined?
+36. What is the purpose of parameter binding in HQL?
+37. What happens if positional parameters are misused?
+38. Can HQL perform aggregate functions?
+39. What is the difference between `getResultList()` and `uniqueResult()`?
+40. How does HQL handle polymorphism?
+
+---
+
+## Section 7: Criteria API & QBE
+
+41. What is the Criteria API primarily used for?
+42. What is the advantage of Criteria over HQL?
+43. What is Query by Example (QBE)?
+44. What limitation exists in QBE?
+45. Which object is used to build criteria queries?
+46. Can Criteria API support dynamic queries?
+47. What is projection in Criteria API?
+48. How are restrictions added in Criteria API?
+49. What happens when multiple restrictions are combined?
+50. Which approach is best for complex dynamic search screens?
+
+---
+
+# 🔴 ADVANCED LEVEL (50 MCQs)
+
+## Section 1: Deep Architecture & Performance
+
+1. What internal mechanism does Hibernate use for dirty checking?
+2. What is the role of first-level cache?
+3. When is the first-level cache cleared?
+4. What is the difference between first-level and second-level cache?
+5. Which cache is mandatory in Hibernate?
+6. What is query cache?
+7. What happens if second-level cache is misconfigured?
+8. Which caching strategy ensures strong consistency?
+9. What is the impact of caching on transactional isolation?
+10. When should caching be avoided?
+
+---
+
+## Section 2: Fetching & Lazy Loading
+
+11. What is lazy loading?
+12. What causes `LazyInitializationException`?
+13. What is eager fetching?
+14. What is the N+1 select problem?
+15. How can the N+1 problem be solved?
+16. What is join fetching?
+17. What is batch fetching?
+18. What is subselect fetching?
+19. Which fetch strategy improves performance in collections?
+20. How does fetch type impact memory usage?
+
+---
+
+## Section 3: Advanced Mapping
+
+21. Difference between `@Embedded` and `@Embeddable`?
+22. What is composite primary key?
+23. Which annotations support composite keys?
+24. What is mappedBy attribute?
+25. What is owning side of a relationship?
+26. How does cascade work in Hibernate?
+27. Difference between `CascadeType.ALL` and specific cascade types?
+28. What is orphan removal?
+29. How does Hibernate handle bi-directional synchronization?
+30. Which inheritance strategy performs best for polymorphic queries?
+
+---
+
+## Section 4: Transactions & Concurrency
+
+31. What is optimistic locking?
+32. Which annotation supports versioning?
+33. What is pessimistic locking?
+34. When should optimistic locking be preferred?
+35. What happens during concurrent updates without locking?
+36. How does Hibernate detect stale objects?
+37. What isolation levels affect Hibernate transactions?
+38. What is propagation in transaction management?
+39. What happens when rollback occurs?
+40. How does flush mode impact transaction behavior?
+
+---
+
+## Section 5: Advanced Querying
+
+41. What is the difference between HQL and native SQL queries?
+42. When should native SQL be preferred?
+43. What is result transformer?
+44. What are DTO projections?
+45. How can pagination be implemented in Hibernate?
+46. What is bulk update in HQL?
+47. What limitation exists in bulk operations?
+48. How does Hibernate handle subqueries?
+49. Can HQL perform joins across unrelated entities?
+50. How does Hibernate manage query plan caching?
+
+
+
+
